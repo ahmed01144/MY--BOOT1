@@ -3,7 +3,7 @@ import google.generativeai as genai
 
 # إعداد الجمالي (Gemini)
 genai.configure(api_key="AIzaSyBrk7hO-XL-MSTlFk2fRr3ieiK_5cxLRUo")
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-1.5-flash-latest')
 
 st.set_page_config(page_title="Gemini Chatbot", page_icon="🤖")
 st.title("الشات بوت الذكي 🚀")
